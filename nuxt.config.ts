@@ -13,5 +13,5 @@ export default defineNuxtConfig({
     '/about': { prerender: true }, '/help': { prerender: true }, '/contact': { prerender: true }, '/privacy': { prerender: true }, '/returns': { prerender: true }, '/terms': { prerender: true },
     '/cart': { ssr: false }, '/checkout/**': { ssr: false }, '/checkout': { ssr: false }, '/account/**': { ssr: false }, '/account': { ssr: false }, '/favorites': { ssr: false }, '/login': { ssr: false }, '/register': { ssr: false }, '/forgot-password': { ssr: false }, '/confirmation': { ssr: false }
   },
-  nitro: { prerender: { crawlLinks: process.argv.includes('generate'), failOnError: true, concurrency: 2, retry: 2, retryDelay: 200 } }
+  nitro: { prerender: { crawlLinks: false, failOnError: true } }
 })

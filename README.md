@@ -61,7 +61,7 @@ NUXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=messagingSenderId-degeri
 | CSR | /cart, /checkout, /confirmation, /favorites, /login, /register, /forgot-password, /account, /account/addresses, /account/orders, /account/orders/:id, /account/reviews |
 | Hata | /[...slug], error.vue |
 
-SSR üretiminde API ve Nuxt birlikte çalışmalı. SSG oluştururken API çalışmalıdır. Statik yayın kişiye özel sayfaları istemcide çalıştırır. Local API adresiyle uzak hosting üzerinde katalog çalışmaz; uzak yayın için ayrı erişilebilir API ve doğru CORS/runtime config gerekir.
+SSR üretiminde API ve Nuxt birlikte çalışmalı. SSG oluştururken API çalışmalıdır. Generate altı bilgi sayfasını açıkça prerender eder; tüm dinamik SSR kataloğu statik olarak dışa aktarılmaz. SSR için üretim Node sunucusunu kullanın. Statik yayın kişiye özel sayfaları istemcide çalıştırır. Local API adresiyle uzak hosting üzerinde katalog çalışmaz; uzak yayın için ayrı erişilebilir API ve doğru CORS/runtime config gerekir.
 
 ## REST API
 
@@ -92,4 +92,4 @@ git branch -M main
 git remote add origin https://github.com/KULLANICI/REPO.git
 git push -u origin main
 ```
-GitHub oturumunu kendi hesabınızla doğrulayın. Öğretmen özel repository istiyorsa collaborator erişimini verin. .env, node_modules, .nuxt, .output ve dist commit etmeyin. AI-LOG.md, REPORT.md, AGENTS.md, SETUP-SOMALI.md, DEMO-SCRIPT.md ve DEFENSE-SOMALI.md dosyalarını okuyun. Videoyu bizzat çalışan uygulamada kaydedin.
+GitHub oturumunu kendi hesabınızla doğrulayın. Öğretmen özel repository istiyorsa collaborator erişimini verin. .env, node_modules, .nuxt, .output ve dist commit etmeyin. AI-LOG.md, REPORT.pdf, REPORT.md, AGENTS.md, SETUP-SOMALI.md, DEMO-SCRIPT.md ve DEFENSE-SOMALI.md dosyalarını okuyun. Videoyu bizzat çalışan uygulamada kaydedin.
