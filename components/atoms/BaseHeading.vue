@@ -1,0 +1,4 @@
+<script setup lang="ts">
+withDefaults(defineProps<{level?:'h1'|'h2'|'h3'}>(),{level:'h2'})
+</script>
+<template><component :is="level" class="heading"><slot /></component></template>
