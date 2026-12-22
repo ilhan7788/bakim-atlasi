@@ -1,0 +1,42 @@
+[
+  {
+    "id": "brand-1",
+    "name": "Luma Lab",
+    "description": "Luma Lab örnek bakım koleksiyonu."
+  },
+  {
+    "id": "brand-2",
+    "name": "Nera Botanics",
+    "description": "Nera Botanics örnek bakım koleksiyonu."
+  },
+  {
+    "id": "brand-3",
+    "name": "Serein",
+    "description": "Serein örnek bakım koleksiyonu."
+  },
+  {
+    "id": "brand-4",
+    "name": "Mira Skin",
+    "description": "Mira Skin örnek bakım koleksiyonu."
+  },
+  {
+    "id": "brand-5",
+    "name": "Olea Studio",
+    "description": "Olea Studio örnek bakım koleksiyonu."
+  },
+  {
+    "id": "brand-6",
+    "name": "Vela Care",
+    "description": "Vela Care örnek bakım koleksiyonu."
+  },
+  {
+    "id": "brand-7",
+    "name": "Sola Ritual",
+    "description": "Sola Ritual örnek bakım koleksiyonu."
+  },
+  {
+    "id": "brand-8",
+    "name": "Aster & Co",
+    "description": "Aster & Co örnek bakım koleksiyonu."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cilt",
+    "name": "Cilt Bakımı",
+    "description": "Yüz bakım ritüeliniz için",
+    "tone": "sage"
+  },
+  {
+    "id": "sac",
+    "name": "Saç Bakımı",
+    "description": "Saç bakım rutininizi tamamlayın",
+    "tone": "peach"
+  },
+  {
+    "id": "makyaj",
+    "name": "Makyaj",
+    "description": "Her gün için renk ve doku",
+    "tone": "rose"
+  },
+  {
+    "id": "vucut",
+    "name": "Vücut Bakımı",
+    "description": "Günlük vücut bakım ürünleri",
+    "tone": "sand"
+  },
+  {
+    "id": "gunes",
+    "name": "Güneş Bakımı",
+    "description": "Günlük bakımın bir parçası",
+    "tone": "gold"
+  },
+  {
+    "id": "parfum",
+    "name": "Parfüm",
+    "description": "Kendinize uygun koku",
+    "tone": "lavender"
+  },
+  {
+    "id": "agiz",
+    "name": "Ağız Bakımı",
+    "description": "Günlük ağız bakımı",
+    "tone": "mint"
+  },
+  {
+    "id": "banyo",
+    "name": "Banyo",
+    "description": "Duş ve banyo ürünleri",
+    "tone": "blue"
+  },
+  {
+    "id": "aksesuar",
+    "name": "Aksesuar",
+    "description": "Bakım araçları",
+    "tone": "rose"
+  },
+  {
+    "id": "erkek",
+    "name": "Erkek Bakımı",
+    "description": "Günlük bakım ihtiyaçları",
+    "tone": "slate"
+  }
+]

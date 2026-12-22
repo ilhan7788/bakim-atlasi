@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ritual",
+    "title": "Bakım zamanı",
+    "subtitle": "Günlük rutininize yeni bir sayfa",
+    "categoryId": "cilt",
+    "tone": "sage"
+  },
+  {
+    "id": "color",
+    "title": "Renkli dokunuşlar",
+    "subtitle": "Makyaj seçkisini keşfedin",
+    "categoryId": "makyaj",
+    "tone": "rose"
+  },
+  {
+    "id": "hair",
+    "title": "Saç bakım seçkisi",
+    "subtitle": "Bakım için küçük adımlar",
+    "categoryId": "sac",
+    "tone": "peach"
+  }
+]
