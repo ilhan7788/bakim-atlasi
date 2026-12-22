@@ -4,5 +4,17 @@
     "title": "Kendinize iyi bakın.",
     "subtitle": "Günlük bakımın en güzel hali.",
     "categoryId": "cilt"
+  },
+  {
+    "id": "second",
+    "title": "Rutinize renk katın.",
+    "subtitle": "Makyaj seçkisini keşfedin.",
+    "categoryId": "makyaj"
+  },
+  {
+    "id": "third",
+    "title": "Saçınıza zaman ayırın.",
+    "subtitle": "Günlük saç bakım ürünleri.",
+    "categoryId": "sac"
   }
 ]

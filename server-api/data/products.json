@@ -73,7 +73,7 @@
     "description": "Gece Kremi. Yüz bakım ritüeliniz için. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "sage",
-    "shape": "tube",
+    "shape": "jar",
     "tags": [
       "Yeni"
     ]
@@ -90,7 +90,7 @@
     "description": "Yüz Maskesi. Yüz bakım ritüeliniz için. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "sage",
-    "shape": "jar",
+    "shape": "dropper",
     "tags": []
   },
   {
@@ -105,7 +105,7 @@
     "description": "Temizleme Balmı. Yüz bakım ritüeliniz için. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "sage",
-    "shape": "dropper",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -120,7 +120,7 @@
     "description": "Göz Kremi. Yüz bakım ritüeliniz için. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "sage",
-    "shape": "bottle",
+    "shape": "tube",
     "tags": [
       "Çok Satan"
     ]
@@ -137,7 +137,7 @@
     "description": "Peeling. Yüz bakım ritüeliniz için. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "sage",
-    "shape": "tube",
+    "shape": "dropper",
     "tags": []
   },
   {
@@ -152,7 +152,7 @@
     "description": "Dudak Bakımı. Yüz bakım ritüeliniz için. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "sage",
-    "shape": "jar",
+    "shape": "bottle",
     "tags": [
       "Yeni"
     ]
@@ -169,7 +169,7 @@
     "description": "Şampuan. Saç bakım rutininizi tamamlayın. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "peach",
-    "shape": "dropper",
+    "shape": "tube",
     "tags": []
   },
   {
@@ -184,7 +184,7 @@
     "description": "Saç Kremi. Saç bakım rutininizi tamamlayın. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "peach",
-    "shape": "bottle",
+    "shape": "jar",
     "tags": [
       "Çok Satan"
     ]
@@ -201,7 +201,7 @@
     "description": "Saç Maskesi. Saç bakım rutininizi tamamlayın. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "peach",
-    "shape": "tube",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -216,7 +216,7 @@
     "description": "Saç Serumu. Saç bakım rutininizi tamamlayın. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "peach",
-    "shape": "jar",
+    "shape": "tube",
     "tags": []
   },
   {
@@ -231,7 +231,7 @@
     "description": "Durulanmayan Bakım. Saç bakım rutininizi tamamlayın. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "peach",
-    "shape": "dropper",
+    "shape": "jar",
     "tags": [
       "Yeni"
     ]
@@ -248,7 +248,7 @@
     "description": "Saç Yağı. Saç bakım rutininizi tamamlayın. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "peach",
-    "shape": "bottle",
+    "shape": "dropper",
     "tags": [
       "Çok Satan"
     ]
@@ -327,7 +327,7 @@
     "description": "Ruj. Her gün için renk ve doku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "rose",
-    "shape": "tube",
+    "shape": "jar",
     "tags": []
   },
   {
@@ -342,7 +342,7 @@
     "description": "Allık. Her gün için renk ve doku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "rose",
-    "shape": "jar",
+    "shape": "dropper",
     "tags": []
   },
   {
@@ -357,7 +357,7 @@
     "description": "Maskara. Her gün için renk ve doku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "rose",
-    "shape": "dropper",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -372,7 +372,7 @@
     "description": "Fondöten. Her gün için renk ve doku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "rose",
-    "shape": "bottle",
+    "shape": "tube",
     "tags": [
       "Çok Satan"
     ]
@@ -389,7 +389,7 @@
     "description": "Dudak Parlatıcısı. Her gün için renk ve doku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "rose",
-    "shape": "tube",
+    "shape": "dropper",
     "tags": [
       "Yeni"
     ]
@@ -406,7 +406,7 @@
     "description": "Kapatıcı. Her gün için renk ve doku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "rose",
-    "shape": "jar",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -421,7 +421,7 @@
     "description": "Pudra. Her gün için renk ve doku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "rose",
-    "shape": "dropper",
+    "shape": "tube",
     "tags": []
   },
   {
@@ -436,7 +436,7 @@
     "description": "Far Paleti. Her gün için renk ve doku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "rose",
-    "shape": "bottle",
+    "shape": "jar",
     "tags": [
       "Çok Satan"
     ]
@@ -453,7 +453,7 @@
     "description": "Kaş Jeli. Her gün için renk ve doku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "rose",
-    "shape": "tube",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -468,7 +468,7 @@
     "description": "Aydınlatıcı. Her gün için renk ve doku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "rose",
-    "shape": "jar",
+    "shape": "tube",
     "tags": [
       "Yeni"
     ]
@@ -485,7 +485,7 @@
     "description": "Vücut Losyonu. Günlük vücut bakım ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "sand",
-    "shape": "dropper",
+    "shape": "jar",
     "tags": []
   },
   {
@@ -500,7 +500,7 @@
     "description": "El Kremi. Günlük vücut bakım ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "sand",
-    "shape": "bottle",
+    "shape": "dropper",
     "tags": [
       "Çok Satan"
     ]
@@ -581,7 +581,7 @@
     "description": "Vücut Spreyi. Günlük vücut bakım ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "sand",
-    "shape": "tube",
+    "shape": "jar",
     "tags": []
   },
   {
@@ -596,7 +596,7 @@
     "description": "El Sabunu. Günlük vücut bakım ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "sand",
-    "shape": "jar",
+    "shape": "dropper",
     "tags": []
   },
   {
@@ -611,7 +611,7 @@
     "description": "Bakım Balmı. Günlük vücut bakım ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "sand",
-    "shape": "dropper",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -626,7 +626,7 @@
     "description": "Vücut Kremi. Günlük vücut bakım ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "sand",
-    "shape": "bottle",
+    "shape": "tube",
     "tags": [
       "Yeni"
     ]
@@ -643,7 +643,7 @@
     "description": "Güneş Kremi SPF 50. Günlük bakımın bir parçası. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "gold",
-    "shape": "tube",
+    "shape": "dropper",
     "tags": []
   },
   {
@@ -658,7 +658,7 @@
     "description": "Güneş Losyonu SPF 30. Günlük bakımın bir parçası. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "gold",
-    "shape": "jar",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -673,7 +673,7 @@
     "description": "Güneş Stick SPF 50. Günlük bakımın bir parçası. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "gold",
-    "shape": "dropper",
+    "shape": "tube",
     "tags": []
   },
   {
@@ -688,7 +688,7 @@
     "description": "Yüz Güneş Kremi. Günlük bakımın bir parçası. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "gold",
-    "shape": "bottle",
+    "shape": "jar",
     "tags": [
       "Çok Satan"
     ]
@@ -705,7 +705,7 @@
     "description": "Güneş Spreyi. Günlük bakımın bir parçası. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "gold",
-    "shape": "tube",
+    "shape": "bottle",
     "tags": [
       "Yeni"
     ]
@@ -722,7 +722,7 @@
     "description": "Güneş Sonrası Losyon. Günlük bakımın bir parçası. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "gold",
-    "shape": "jar",
+    "shape": "tube",
     "tags": []
   },
   {
@@ -737,7 +737,7 @@
     "description": "Günlük SPF 30. Günlük bakımın bir parçası. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "gold",
-    "shape": "dropper",
+    "shape": "jar",
     "tags": []
   },
   {
@@ -752,7 +752,7 @@
     "description": "Renkli SPF 50. Günlük bakımın bir parçası. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "gold",
-    "shape": "bottle",
+    "shape": "dropper",
     "tags": [
       "Çok Satan"
     ]
@@ -833,7 +833,7 @@
     "description": "Eau de Toilette Fresh. Kendinize uygun koku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "lavender",
-    "shape": "tube",
+    "shape": "jar",
     "tags": []
   },
   {
@@ -848,7 +848,7 @@
     "description": "Body Mist Cotton. Kendinize uygun koku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "lavender",
-    "shape": "jar",
+    "shape": "dropper",
     "tags": []
   },
   {
@@ -863,7 +863,7 @@
     "description": "Eau de Parfum Cedar. Kendinize uygun koku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "lavender",
-    "shape": "dropper",
+    "shape": "bottle",
     "tags": [
       "Yeni"
     ]
@@ -880,7 +880,7 @@
     "description": "Eau de Toilette Citrus. Kendinize uygun koku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "lavender",
-    "shape": "bottle",
+    "shape": "tube",
     "tags": [
       "Çok Satan"
     ]
@@ -897,7 +897,7 @@
     "description": "Roll-on Parfüm. Kendinize uygun koku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "lavender",
-    "shape": "tube",
+    "shape": "dropper",
     "tags": []
   },
   {
@@ -912,7 +912,7 @@
     "description": "Body Mist Vanilla. Kendinize uygun koku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "lavender",
-    "shape": "jar",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -927,7 +927,7 @@
     "description": "Eau de Parfum Iris. Kendinize uygun koku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "lavender",
-    "shape": "dropper",
+    "shape": "tube",
     "tags": []
   },
   {
@@ -942,7 +942,7 @@
     "description": "Eau de Toilette Ocean. Kendinize uygun koku. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "lavender",
-    "shape": "bottle",
+    "shape": "jar",
     "tags": [
       "Yeni"
     ]
@@ -957,9 +957,9 @@
     "rating": 4.5,
     "reviewCount": 190,
     "description": "Diş Macunu. Günlük ağız bakımı. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "50 ml",
+    "size": "1 adet",
     "tone": "mint",
-    "shape": "tube",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -972,9 +972,9 @@
     "rating": 4.6,
     "reviewCount": 193,
     "description": "Diş Fırçası. Günlük ağız bakımı. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "100 ml",
+    "size": "1 adet",
     "tone": "mint",
-    "shape": "jar",
+    "shape": "tube",
     "tags": []
   },
   {
@@ -987,9 +987,9 @@
     "rating": 4.7,
     "reviewCount": 196,
     "description": "Diş İpi. Günlük ağız bakımı. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "200 ml",
+    "size": "1 adet",
     "tone": "mint",
-    "shape": "dropper",
+    "shape": "jar",
     "tags": []
   },
   {
@@ -1002,9 +1002,9 @@
     "rating": 4.8,
     "reviewCount": 199,
     "description": "Ağız Çalkalama Suyu. Günlük ağız bakımı. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "30 ml",
+    "size": "1 adet",
     "tone": "mint",
-    "shape": "bottle",
+    "shape": "dropper",
     "tags": [
       "Çok Satan"
     ]
@@ -1019,7 +1019,7 @@
     "rating": 4.9,
     "reviewCount": 202,
     "description": "Dil Temizleyici. Günlük ağız bakımı. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "50 ml",
+    "size": "1 adet",
     "tone": "mint",
     "shape": "tube",
     "tags": [
@@ -1036,7 +1036,7 @@
     "rating": 3.9,
     "reviewCount": 205,
     "description": "Diş Fırçası Seti. Günlük ağız bakımı. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "100 ml",
+    "size": "1 adet",
     "tone": "mint",
     "shape": "jar",
     "tags": []
@@ -1051,7 +1051,7 @@
     "rating": 4.0,
     "reviewCount": 208,
     "description": "Diş Arası Fırçası. Günlük ağız bakımı. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "200 ml",
+    "size": "1 adet",
     "tone": "mint",
     "shape": "dropper",
     "tags": []
@@ -1066,7 +1066,7 @@
     "rating": 4.1,
     "reviewCount": 211,
     "description": "Diş Macunu Mint. Günlük ağız bakımı. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "30 ml",
+    "size": "1 adet",
     "tone": "mint",
     "shape": "bottle",
     "tags": [
@@ -1083,9 +1083,9 @@
     "rating": 4.2,
     "reviewCount": 214,
     "description": "Seyahat Bakım Seti. Günlük ağız bakımı. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "50 ml",
+    "size": "1 adet",
     "tone": "mint",
-    "shape": "tube",
+    "shape": "jar",
     "tags": []
   },
   {
@@ -1098,9 +1098,9 @@
     "rating": 4.3,
     "reviewCount": 217,
     "description": "Diş Fırçası Kabı. Günlük ağız bakımı. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "100 ml",
+    "size": "1 adet",
     "tone": "mint",
-    "shape": "jar",
+    "shape": "dropper",
     "tags": [
       "Yeni"
     ]
@@ -1117,7 +1117,7 @@
     "description": "Duş Jeli. Duş ve banyo ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "blue",
-    "shape": "dropper",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -1132,7 +1132,7 @@
     "description": "Banyo Köpüğü. Duş ve banyo ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "blue",
-    "shape": "bottle",
+    "shape": "tube",
     "tags": [
       "Çok Satan"
     ]
@@ -1149,7 +1149,7 @@
     "description": "Banyo Tuzu. Duş ve banyo ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "blue",
-    "shape": "tube",
+    "shape": "dropper",
     "tags": []
   },
   {
@@ -1164,7 +1164,7 @@
     "description": "Duş Sabunu. Duş ve banyo ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "blue",
-    "shape": "jar",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -1179,7 +1179,7 @@
     "description": "Duş Yağı. Duş ve banyo ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "blue",
-    "shape": "dropper",
+    "shape": "tube",
     "tags": [
       "Yeni"
     ]
@@ -1196,7 +1196,7 @@
     "description": "Duş Peelingi. Duş ve banyo ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "blue",
-    "shape": "bottle",
+    "shape": "jar",
     "tags": [
       "Çok Satan"
     ]
@@ -1213,7 +1213,7 @@
     "description": "Banyo Süngeri. Duş ve banyo ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "blue",
-    "shape": "tube",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -1228,7 +1228,7 @@
     "description": "Duş Kremi. Duş ve banyo ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "blue",
-    "shape": "jar",
+    "shape": "tube",
     "tags": []
   },
   {
@@ -1243,7 +1243,7 @@
     "description": "Duş Jeli Citrus. Duş ve banyo ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "blue",
-    "shape": "dropper",
+    "shape": "jar",
     "tags": []
   },
   {
@@ -1258,7 +1258,7 @@
     "description": "Duş Jeli Cotton. Duş ve banyo ürünleri. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "blue",
-    "shape": "bottle",
+    "shape": "dropper",
     "tags": [
       "Yeni"
     ]
@@ -1273,7 +1273,7 @@
     "rating": 4.3,
     "reviewCount": 250,
     "description": "Makyaj Süngeri. Bakım araçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "50 ml",
+    "size": "1 adet",
     "tone": "rose",
     "shape": "tube",
     "tags": []
@@ -1288,7 +1288,7 @@
     "rating": 4.4,
     "reviewCount": 253,
     "description": "Yüz Fırçası. Bakım araçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "100 ml",
+    "size": "1 adet",
     "tone": "rose",
     "shape": "jar",
     "tags": []
@@ -1303,7 +1303,7 @@
     "rating": 4.5,
     "reviewCount": 256,
     "description": "Saç Fırçası. Bakım araçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "200 ml",
+    "size": "1 adet",
     "tone": "rose",
     "shape": "dropper",
     "tags": []
@@ -1318,7 +1318,7 @@
     "rating": 4.6,
     "reviewCount": 259,
     "description": "Makyaj Çantası. Bakım araçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "30 ml",
+    "size": "1 adet",
     "tone": "rose",
     "shape": "bottle",
     "tags": [
@@ -1335,9 +1335,9 @@
     "rating": 4.7,
     "reviewCount": 262,
     "description": "Toka Seti. Bakım araçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "50 ml",
+    "size": "1 adet",
     "tone": "rose",
-    "shape": "tube",
+    "shape": "jar",
     "tags": [
       "Yeni"
     ]
@@ -1352,9 +1352,9 @@
     "rating": 4.8,
     "reviewCount": 265,
     "description": "Tırnak Törpüsü. Bakım araçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "100 ml",
+    "size": "1 adet",
     "tone": "rose",
-    "shape": "jar",
+    "shape": "dropper",
     "tags": []
   },
   {
@@ -1367,9 +1367,9 @@
     "rating": 4.9,
     "reviewCount": 268,
     "description": "Makyaj Fırçası. Bakım araçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "200 ml",
+    "size": "1 adet",
     "tone": "rose",
-    "shape": "dropper",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -1382,9 +1382,9 @@
     "rating": 3.9,
     "reviewCount": 271,
     "description": "Saç Bandı. Bakım araçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "30 ml",
+    "size": "1 adet",
     "tone": "rose",
-    "shape": "bottle",
+    "shape": "tube",
     "tags": [
       "Çok Satan"
     ]
@@ -1399,9 +1399,9 @@
     "rating": 4.0,
     "reviewCount": 274,
     "description": "Seyahat Şişesi. Bakım araçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "50 ml",
+    "size": "1 adet",
     "tone": "rose",
-    "shape": "tube",
+    "shape": "dropper",
     "tags": []
   },
   {
@@ -1414,9 +1414,9 @@
     "rating": 4.1,
     "reviewCount": 277,
     "description": "Ayna. Bakım araçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
-    "size": "100 ml",
+    "size": "1 adet",
     "tone": "rose",
-    "shape": "jar",
+    "shape": "bottle",
     "tags": [
       "Yeni"
     ]
@@ -1433,7 +1433,7 @@
     "description": "Yüz Yıkama Jeli. Günlük bakım ihtiyaçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "slate",
-    "shape": "dropper",
+    "shape": "tube",
     "tags": []
   },
   {
@@ -1448,7 +1448,7 @@
     "description": "Tıraş Köpüğü. Günlük bakım ihtiyaçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "slate",
-    "shape": "bottle",
+    "shape": "jar",
     "tags": [
       "Çok Satan"
     ]
@@ -1465,7 +1465,7 @@
     "description": "Tıraş Sonrası Balm. Günlük bakım ihtiyaçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "50 ml",
     "tone": "slate",
-    "shape": "tube",
+    "shape": "bottle",
     "tags": []
   },
   {
@@ -1480,7 +1480,7 @@
     "description": "Şampuan. Günlük bakım ihtiyaçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "100 ml",
     "tone": "slate",
-    "shape": "jar",
+    "shape": "tube",
     "tags": []
   },
   {
@@ -1495,7 +1495,7 @@
     "description": "Deodorant. Günlük bakım ihtiyaçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "200 ml",
     "tone": "slate",
-    "shape": "dropper",
+    "shape": "jar",
     "tags": [
       "Yeni"
     ]
@@ -1512,7 +1512,7 @@
     "description": "Sakal Yağı. Günlük bakım ihtiyaçları. Eğitim projesi için oluşturulmuş örnek ürün; gerçek satışa sunulmaz.",
     "size": "30 ml",
     "tone": "slate",
-    "shape": "bottle",
+    "shape": "dropper",
     "tags": [
       "Çok Satan"
     ]
