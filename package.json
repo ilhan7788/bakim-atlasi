@@ -1,1 +1,32 @@
-{"name":"beauty-shop-course-project","private":true,"type":"module","scripts":{"dev":"nuxt dev","api":"node server-api/index.mjs","build":"nuxt build","generate":"nuxt generate","typecheck":"nuxt typecheck","test":"node --test tests/*.test.mjs","postinstall":"nuxt prepare"},"dependencies":{"nuxt":"3.21.11","vue":"^3.5.0","vue-router":"^4.5.0","@pinia/nuxt":"^0.11.3","pinia":"^3.0.0","firebase":"^12.0.0","express":"^5.1.0","cors":"^2.8.5","lucide-vue-next":"^0.468.0"},"devDependencies":{"typescript":"^5.8.0","vue-tsc":"^3.0.0","@types/node":"^22.0.0"}}
+{
+  "name": "beauty-shop-course-project",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "api": "node server-api/index.mjs",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "typecheck": "nuxt typecheck",
+    "test": "node --test tests/*.test.mjs",
+    "postinstall": "nuxt prepare",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.3",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "firebase": "^12.0.0",
+    "lucide-vue-next": "^0.468.0",
+    "nuxt": "3.21.11",
+    "pinia": "^3.0.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^5.8.0",
+    "vue-tsc": "^3.0.0"
+  }
+}
