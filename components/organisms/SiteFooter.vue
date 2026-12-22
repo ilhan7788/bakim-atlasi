@@ -1,0 +1,4 @@
+<script setup lang="ts">
+const links=[{title:'Kurumsal',items:[['Hakkımızda','/about'],['İletişim','/contact'],['Gizlilik','/privacy']]},{title:'Müşteri hizmetleri',items:[['Yardım / SSS','/help'],['İade ve değişim','/returns'],['Kullanım koşulları','/terms']]},{title:'Hesabım',items:[['Profil','/account'],['Siparişlerim','/account/orders'],['Favorilerim','/favorites']]}]
+</script>
+<template><footer class="site-footer"><div class="container footer-grid"><div><NuxtLink to="/" class="wordmark">bakım<span>atlası.</span></NuxtLink><p>Günlük bakımın kişisel, sade hali.</p><p class="muted">Web Programlama öğrenci projesi. Gerçek satış yapılmaz.</p></div><div v-for="group in links" :key="group.title"><h3>{{group.title}}</h3><NuxtLink v-for="item in group.items" :key="item[1]" :to="item[1]">{{item[0]}}</NuxtLink></div></div><div class="container footer-bottom">© 2026 Bakım Atlası. Watsons'tan işlevsel olarak esinlenen bağımsız eğitim demosu.</div></footer></template>
