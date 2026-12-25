@@ -1,16 +1,85 @@
-# Web Programlama Proje Raporu
+# Web Programming Project Report
 
-Öğrenci: Ilhan Mohamed Ibrahim, 200101132  
-Proje: Bakım Atlası (Watsons Türkiye işlevsel referansı)  
-Tarih: 22.12.2026
+## Bakım Atlası
 
-## Amaç ve kapsam
-Watsons Türkiye'deki kişisel bakım e-ticaret işlevlerinden esinlenen özgün bir eğitim uygulaması geliştirildi. Kategoriler, ürün arama ve filtreleme, ürün detayı, favoriler, sepet, üyelik, teslimat adresleri, üç aşamalı ödeme simülasyonu, sipariş geçmişi ve kullanıcıya özel ürün değerlendirmeleri desteklenir. Gerçek Watsons API'si, logosu ve ürün görselleri kullanılmaz. Ürün ve sipariş verileri simülasyondur.
+Student: Ilhan Mohamed Ibrahim
+Student Number: 200101132
+Department: Computer Engineering
+Course: Web Programming
+Reference Website: Watsons Türkiye
 
-## Mimari
-Arayüz Nuxt 3, Vue 3 Composition API ve TypeScript strict kullanır. Atomic Design bileşenleri yeniden kullanılabilir parçalara ayrılmıştır. Nuxt dosya tabanlı Router, dört layout, üç route middleware, Pinia store'ları ve composable'lar kullanılır. Express, yerel JSON veri setinden 15 GET endpoint sunar. Katalogda 100 ürün, 10 kategori ve 8 demo marka vardır. SSR katalog sayfalarında arama motorları için HTML sağlar. Bilgi sayfaları SSG ile statik oluşturulur. Hesap, sepet ve ödeme sayfaları CSR kullanır.
+## 1. Project Objective
 
-Firebase Authentication e-posta/şifre, Firestore ise kullanıcıya özel veriler için kullanılır. UID temelli güvenlik kuralları sahip olmayan kullanıcılara erişim vermez. Firebase ayarları .env içinde tutulur. Gerçek ödeme alınmaz.
+The objective of this project is to develop
+a functional beauty and personal care
+e-commerce application using modern web
+development technologies.
 
-## Uygulama, test ve sınırlamalar
-Vue ref, reactive, computed, watch, v-model, v-if, v-for, v-bind, v-on, props, emits, slots ve lifecycle örnekleri içerir. Responsive tasarım mobil, tablet ve masaüstü boyutlarını hedefler. SEO başlıkları ve açıklamalar, yükleniyor/boş/hata durumları vardır. TypeScript, API, build/generate ve tarayıcı kontrolü gerçekleştirilmiştir; sonuçların ayrıntısı TEST-RESULTS.md dosyasındadır. Firebase'in gerçek öğrenci projesindeki canlı doğrulaması teslim öncesinde tamamlanmalıdır. AI kullanım kaydı AI-LOG.md dosyasındadır. Uygulama canlı ticari ürün değildir.
+The application is inspired by the shopping
+functionalities of Watsons Türkiye and uses
+an original visual design.
+
+## 2. Technologies and Architecture
+
+The frontend uses Nuxt 3, Vue 3 Composition
+API, TypeScript, Pinia and Atomic Design.
+
+The backend uses Node.js, Express.js and
+a REST API with JSON product data.
+
+Firebase Authentication manages user accounts,
+while Cloud Firestore stores user-specific data.
+
+The project implements SSR, SSG and CSR
+rendering strategies.
+
+## 3. Project Features
+
+- 100 demonstration products
+- 10 categories and 8 brands
+- 26 route files
+- 4 layouts
+- 15 REST API endpoints
+- Product search and filtering
+- Shopping cart and favorites
+- User authentication
+- Delivery address management
+- Demo checkout and order history
+- Responsive interface design
+
+## 4. Testing and Verification
+
+Automated development tests covered TypeScript,
+API functionality, production builds, static
+generation and responsive design.
+
+The student completed manual testing of Firebase
+Authentication, Firestore, registration, login,
+favorites, shopping cart, checkout and order
+storage on a local Windows computer.
+
+The core shopping workflow was successfully
+verified.
+
+## 5. Development Process
+
+AI assistance was used for implementation,
+technical guidance, debugging and documentation.
+
+The student completed local configuration,
+Firebase setup, manual testing, troubleshooting
+and GitHub repository delivery.
+
+## 6. Conclusion
+
+Bakım Atlası demonstrates the integration
+of frontend development, backend services,
+database management and user authentication
+in an educational e-commerce application.
+
+Payments are simulated and no real financial
+transactions are performed.
+
+## GitHub Repository
+
+https://github.com/ilhan7788/bakim-atlasi
