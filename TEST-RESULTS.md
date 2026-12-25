@@ -1,4 +1,4 @@
-# Test sonuçları | 22.12.2026
+# Test sonuçları | 25.12.2026
 
 Ortam: Node.js 24, Nuxt 3.21.11, Chromium headless. Express ve Nuxt üretim sunucusu ayrı yerel portlarda çalıştı. Firebase proje değerleri kullanıcıya aittir ve bu test ortamında yoktur.
 
