@@ -1,22 +1,115 @@
-# Test sonuçları | 25.12.2026
+# Project Test Results
 
-Ortam: Node.js 24, Nuxt 3.21.11, Chromium headless. Express ve Nuxt üretim sunucusu ayrı yerel portlarda çalıştı. Firebase proje değerleri kullanıcıya aittir ve bu test ortamında yoktur.
+## Project: Bakım Atlası
 
-| Kontrol | Sonuç |
+## 1. Development Environment
+
+- Node.js
+- Nuxt 3
+- Vue 3
+- TypeScript
+- Express.js
+- Firebase Authentication
+- Cloud Firestore
+- Chromium and Google Chrome
+
+## 2. Automated Test Results
+
+The following tests were completed during
+AI-assisted development.
+
+| Test | Result |
 |---|---|
-| npm run typecheck | PASS |
-| npm test | PASS, 4 API test grubu (katalog sayıları, filtre/sıralama/sayfalama, arama/404, endpoint kontrolleri) |
-| npm run build | PASS |
-| npm run generate | PASS, 14 prerender çıktısı (6 SSG bilgi sayfası ve payload'ları ile fallback) |
-| Chromium | PASS: ana sayfa, favorilerin yeniden yüklemede korunması, arama, ürün detayı, mini sepet, sepetin yeniden yüklemede korunması, giriş koruması, boş form hata doğrulaması |
-| SSR | PASS, kategori HTML yanıtında ürün adı JavaScript çalıştırmadan bulundu |
-| Responsive | PASS, 390, 820 ve 1440 px ekranlarda yatay taşma yok |
-| Browser error/hydration | PASS, son tarayıcı senaryosunda 0 hata |
+| npm run typecheck | Passed |
+| npm test | Passed - 4 API test groups |
+| npm run build | Passed |
+| npm run generate | Passed - 14 prerender outputs |
+| Product catalog | Passed |
+| Search, filtering and sorting | Passed |
+| Pagination | Passed |
+| Server-side rendering | Passed |
+| Form validation | Passed |
+| Route protection | Passed |
+| Responsive design | Passed |
+| Browser hydration | Passed in final test |
 
-İlk geniş statik crawl denemesi bir kez başarılı oldu fakat sonraki denemelerde rastlantısal 500 üretti. Öğretmenin SSR/SSG ayrımı için SSG açıkça altı bilgi sayfası ile sınırlandı, SSR rotaları Node sunucuda dinamik kalır. Son generate başarılı.
+Responsive testing covered mobile (390px),
+tablet (820px), and desktop (1440px) layouts.
 
-İlk tarayıcı run'ında iki aynı isimli düğme test locator'ı düzeltilmiş; sonraki run'da misafir kalıcılığı nedeniyle oluşan hydration mismatch Nuxt suspense çözülene kadar veri yüklemeyi erteleyerek giderilmiştir. Son Chromium run'ı başarılı. Build sırasında Firebase paket boyutu uyarısı vardır (hata değildir). Sandbox'ta Nuxt dev IPC kısıtına rastlandığı için üretim sunucusu ile doğrulandı.
+## 3. Student Manual Testing
 
-Test edilmeyen: gerçek Firebase Authentication, Firestore yazma/okuma ve kullanıcıların birbirinden izolasyonunun canlı proje üzerinde doğrulanması; gerçek tarayıcı login/checkout uçtan uca testi. Kullanıcı kurulumdan sonra README adımlarını tamamlamalıdır. Demo ödeme gerçek ödeme değildir.
+The following tests were performed by the
+student on a Windows computer.
 
-Tarayıcı ekran görüntüleri: screenshots/desktop.png, screenshots/tablet.png, screenshots/mobile.png.
+| Feature | Result |
+|---|---|
+| Local frontend server | Passed |
+| Backend API | Passed |
+| Firebase configuration | Passed |
+| User registration | Passed |
+| User login and logout | Passed |
+| User profile | Passed |
+| Shopping cart | Passed |
+| Product quantity update | Passed |
+| Favorites | Passed |
+| Delivery address | Passed |
+| Shipping method selection | Passed |
+| Demo payment | Passed |
+| Order confirmation | Passed |
+| Order history | Passed |
+| Firestore data storage | Passed |
+| GitHub upload | Passed |
+
+## 4. Database Verification
+
+The following collections were observed in
+the live Firestore project:
+
+- users
+- carts
+- favorites
+- addresses
+- orders
+
+User registration and order storage were
+verified through the Firebase Console.
+
+## 5. Issues and Solutions
+
+- An invalid Firebase API key prevented
+  registration. The configuration was
+  corrected and registration succeeded.
+
+- Initial hydration issues were addressed
+  during development.
+
+- Static generation was limited to designated
+  SSG pages to improve build reliability.
+
+- A generic profile name appeared after
+  login. The student updated the profile
+  and confirmed the updated information.
+
+## 6. Limitations
+
+- Password reset, review submission, and
+  cross-user data isolation have not yet
+  been verified in the live Firebase project.
+
+- Payment processing is simulated.
+
+- No real banking information or financial
+  transactions are required.
+
+## 7. Screenshots
+
+- screenshots/desktop.png
+- screenshots/tablet.png
+- screenshots/mobile.png
+
+## Conclusion
+
+The core shopping workflow was successfully
+tested, from product selection and account
+registration to checkout, order confirmation,
+and Firestore data storage.
