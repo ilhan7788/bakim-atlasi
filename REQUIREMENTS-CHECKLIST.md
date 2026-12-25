@@ -1,42 +1,86 @@
-# Gereksinim kontrol listesi
+# Project Requirements Checklist
 
-Bu liste PDF'deki teknik asgari sayıların ve ana kullanıcı akışlarının proje içindeki karşılıklarını gösterir. Gerçek servis hesabı ile yapılan test, GitHub erişimi ve video öğrencinin teslimden önce tamamlayacağı adımlardır.
+## Project: Bakım Atlası
 
-| Gereksinim | Projedeki karşılık |
+This document describes how the project meets the
+technical and functional requirements of the
+Web Programming course.
+
+| Requirement | Project Implementation |
 |---|---|
-| Nuxt 3 ve Vue 3 Composition API | nuxt.config.ts, pages, components, script setup lang="ts" |
-| TypeScript strict, açık any yok | tsconfig, types, TypeScript kontrolü |
-| 15 sayfa | 26 .vue rota dosyası (catch-all dahil) |
-| 4 layout | default, auth, account, checkout |
-| 15 atom, 12 molecule, 8 organism | 15, 13, 12; tüm bileşenler arayüzde kullanılır |
-| 5 store | cart, auth, favorites, catalog, ui |
-| 6 composable | 8: API, auth, cart, catalog, debounce, validation, products, toast |
-| 3 middleware | auth, guest, cart-not-empty |
-| 4 dinamik/iç içe rota | category/:slug, brand/:slug, product/:id, account/orders/:id, catch-all |
-| 12 API endpoint, liste işlemleri | 15 GET; products, search, category products ve brand products filtre/sıralama/sayfalama |
-| 100 ürün, 10 kategori, 8 marka | JSON dosyaları, otomatik API testi |
-| Firebase Auth/Firestore | Auth e-posta/şifre, 6 UID koleksiyonu ve sahiplik kuralları |
-| 6 SSR sayfa | 7 route pattern: home, category, categories, brand, product, search, campaigns |
-| 4 SSG sayfa | 6 bilgi sayfası (about, help, contact, privacy, returns, terms) |
-| 2 CSR sayfa | 12 kişisel/işlem rotası |
-| 12 TypeScript interface | 15 interface |
-| Responsive | mobil 390px, tablet 820px, masaüstü 1440px tarayıcı testi |
-| 4 doğrulamalı form | login, register, reset, address; ek olarak review ve profile |
-| Ana akış | home, kategori, arama, ürün, marka, kampanya, sepet, checkout, onay |
-| Hesap | login, register, reset, profil, sipariş listesi/detay, adres, favori, yorum |
-| Bilgi ve hata | about/help/contact/privacy/returns/terms, catch-all 404, error.vue |
-| Dialog/drawer | mini sepet, mobil menü, mobil filtre, adres ekleme/düzenleme, login, ürün önizleme, toast |
-| Vue temel konuları | ref, reactive, computed, watch, directives, event modifiers, props, emit, slot, lifecycle |
-| SEO | useSeoMeta, sayfa başlık ve açıklamaları, SSR |
-| Geliştirme ve test | npm test, typecheck, build, generate, browser senaryosu |
-| README, AGENTS, AI-LOG | Repo içinde (AI-LOG 13 gerçek iş kaydı) |
-| Rapor | REPORT.pdf (1 sayfa) ve düzenlenebilir REPORT.md |
-| 50 anlamlı commit | Git geçmişi dahil; asistanın gerçek geliştirme katkıları |
-| Video ve GitHub | DEMO-SCRIPT.md ve README rehberleri; öğrenci kendi hesabı ile tamamlar |
+| Nuxt 3 and Vue 3 | Composition API and Single File Components |
+| TypeScript | Strict TypeScript configuration |
+| 15 pages | 26 Vue route files |
+| 4 layouts | Default, auth, account and checkout |
+| 15 atoms | 15 atomic components |
+| 12 molecules | 13 molecule components |
+| 8 organisms | 12 organism components |
+| 5 stores | Cart, auth, favorites, catalog and UI |
+| 6 composables | 8 reusable composables |
+| 3 middleware | Authentication, guest and cart validation |
+| 4 dynamic routes | Category, brand, product and order routes |
+| 12 API endpoints | 15 Express API endpoints |
+| 100 products | 100 demonstration products |
+| 10 categories | 10 product categories |
+| 8 brands | 8 demonstration brands |
+| Firebase Authentication | Email and password authentication |
+| Firestore Database | 6 supported user data collections |
+| Security rules | User-specific data access based on UID |
+| 6 SSR pages | 7 SSR route patterns |
+| 4 SSG pages | 6 static information pages |
+| 2 CSR pages | 12 personal and transaction routes |
+| 12 TypeScript interfaces | 15 TypeScript interfaces |
+| Responsive design | Desktop, tablet and mobile layouts |
+| Form validation | Login, registration, password reset and address forms |
+| Vue fundamentals | Ref, reactive, computed, watch, directives, props, emits, slots and lifecycle hooks |
+| SEO | Page titles, descriptions and server-side rendering |
+| Git version control | 83 development-assistant commits plus subsequent student updates |
+| GitHub repository | Public repository created and uploaded |
+| Documentation | README, AGENTS, AI-LOG and project report |
 
-## Teslimden önce
-- Firebase proje ayarlarını .env içinde doldur ve kuralları Publish yap.
-- Kayıt, giriş, çıkış, favori, adres, yorum ve demo siparişi test et.
-- GitHub'a kendi hesabınla yükle ve öğretmene erişim sağla.
-- Referans ve özgün sitenin işlevlerinin karşılaştırıldığı 3–5 dakikalık videoyu kaydet.
-- Kendi anlatımın için DEFENSE-SOMALI.md'yi çalış. Orijinal Watsons arayüzünün birebir görsel kopyası değildir.
+## Functional Features
+
+- Product browsing and search
+- Category and brand filtering
+- Product details
+- Shopping cart
+- Favorites
+- User registration and login
+- User profile
+- Delivery address management
+- Shipping options
+- Payment simulation
+- Order confirmation and history
+- Product reviews
+- Error and loading states
+
+## Student Verification
+
+The following features were tested on the
+student's local computer:
+
+- [x] Frontend and backend startup
+- [x] Firebase configuration
+- [x] User registration and login
+- [x] Firestore connection
+- [x] Shopping cart
+- [x] Favorites
+- [x] User profile
+- [x] Delivery address
+- [x] Demo checkout
+- [x] Order confirmation
+- [x] Order history and database storage
+- [x] Public GitHub repository
+- [ ] Presentation video
+- [ ] Final submission
+
+## Project Repository
+
+https://github.com/ilhan7788/bakim-atlasi
+
+## Project Scope
+
+Bakım Atlası is an educational e-commerce
+application with an original visual design.
+Products and payments are simulated.
+No real financial transactions are processed.
