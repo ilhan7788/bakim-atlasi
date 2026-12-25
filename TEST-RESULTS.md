@@ -36,6 +36,12 @@ AI-assisted development.
 Responsive testing covered mobile (390px),
 tablet (820px), and desktop (1440px) layouts.
 
+## 2a. Final recheck (December 25, 2026)
+
+The original source revision was rechecked in the development workspace. TypeScript checking and all four API test groups passed again, and the production build succeeded. The repository was confirmed public with 92 commits at the time of inspection.
+
+A fresh offline dependency installation could not complete because a required npm package was not cached. This is an environment limitation, not proof of a project installation failure. A fresh online installation from the public repository on the student's Windows computer remains necessary. The repeat browser test was blocked because Chromium's executable was missing in the current environment. Earlier browser results remain recorded above; the mobile filter interaction still requires a direct check.
+
 ## 3. Student Manual Testing
 
 The following tests were performed by the

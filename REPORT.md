@@ -1,85 +1,29 @@
-# Web Programming Project Report
+# Web Programming Project Report: Bakım Atlası
 
-## Bakım Atlası
+Student: Ilhan Mohamed Ibrahim | Student number: 200101132  
+Department: Computer Engineering | Course: Web Programming  
+Reference: Watsons Türkiye
 
-Student: Ilhan Mohamed Ibrahim
-Student Number: 200101132
-Department: Computer Engineering
-Course: Web Programming
-Reference Website: Watsons Türkiye
+## Objective and architecture
 
-## 1. Project Objective
+Bakım Atlası is an educational beauty and personal-care e-commerce project. Watsons Türkiye was chosen as a functional reference for product browsing, search, cart and account workflows. The project uses an original brand identity and simulated catalog rather than copying its proprietary assets or interface.
 
-The objective of this project is to develop
-a functional beauty and personal care
-e-commerce application using modern web
-development technologies.
+The frontend uses Nuxt 3, Vue 3 Composition API, strict TypeScript, Pinia and Atomic Design. The local Express REST API serves JSON catalog data; Firebase Authentication and Cloud Firestore handle accounts and user-specific data. SSR serves public catalog pages, SSG generates static information pages, and CSR handles private and transactional flows.
 
-The application is inspired by the shopping
-functionalities of Watsons Türkiye and uses
-an original visual design.
+The implementation includes 26 route files, four layouts, 15 atoms, 13 molecules, 12 organisms, five stores, eight composables, three middleware files, 15 API endpoints, 100 products, 10 categories and eight brands.
 
-## 2. Technologies and Architecture
+## Challenges and solutions
 
-The frontend uses Nuxt 3, Vue 3 Composition
-API, TypeScript, Pinia and Atomic Design.
+Development encountered TypeScript and hydration issues, reliable API access during static generation, and local Firebase configuration problems. Assistant-led fixes separated browser-only Firebase initialization from SSR and limited prerendering to intended routes. The student corrected local Firebase configuration, enabled authentication, configured Firestore rules and verified a simulated shopping workflow. A generic profile name was manually updated during testing. Git authentication and the working directory were corrected before publishing the repository.
 
-The backend uses Node.js, Express.js and
-a REST API with JSON product data.
+## AI assistance and its limitations
 
-Firebase Authentication manages user accounts,
-while Cloud Firestore stores user-specific data.
+ChatGPT assisted with architecture, code implementation, demo data, debugging, tests and documentation. The student installed and ran the project, configured Firebase, verified registration, sign-in, favorites, cart, delivery address, checkout and order storage, and published the GitHub repository. AI outputs required verification: initial build and hydration issues needed adjustment; generated demo data and assets cannot prove full parity with Watsons, and AI could not independently validate the student's live Firebase account. The AI usage log records these contributions transparently.
 
-The project implements SSR, SSG and CSR
-rendering strategies.
+## Verification and remaining limitations
 
-## 3. Project Features
+Development checks passed for TypeScript, four API test groups, production build, static generation and browser/responsive scenarios at 390, 820 and 1440 px. The student's screenshots and confirmation show five live Firestore collections: users, carts, favorites, addresses and orders.
 
-- 100 demonstration products
-- 10 categories and 8 brands
-- 26 route files
-- 4 layouts
-- 15 REST API endpoints
-- Product search and filtering
-- Shopping cart and favorites
-- User authentication
-- Delivery address management
-- Demo checkout and order history
-- Responsive interface design
+Payments, shipping and stock are simulated. Visual fidelity and complete page-by-page parity with the reference site have not been verified. Live password reset, review submission and isolation between two user accounts still require testing. A fresh installation, the 3–5 minute demo video and preparation for oral defense are final submission checks.
 
-## 4. Testing and Verification
-
-Automated development tests covered TypeScript,
-API functionality, production builds, static
-generation and responsive design.
-
-The student completed manual testing of Firebase
-Authentication, Firestore, registration, login,
-favorites, shopping cart, checkout and order
-storage on a local Windows computer.
-
-The core shopping workflow was successfully
-verified.
-
-## 5. Development Process
-
-AI assistance was used for implementation,
-technical guidance, debugging and documentation.
-
-The student completed local configuration,
-Firebase setup, manual testing, troubleshooting
-and GitHub repository delivery.
-
-## 6. Conclusion
-
-Bakım Atlası demonstrates the integration
-of frontend development, backend services,
-database management and user authentication
-in an educational e-commerce application.
-
-Payments are simulated and no real financial
-transactions are performed.
-
-## GitHub Repository
-
-https://github.com/ilhan7788/bakim-atlasi
+Repository: https://github.com/ilhan7788/bakim-atlasi

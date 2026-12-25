@@ -24,14 +24,14 @@ Web Programming course.
 | 10 categories | 10 product categories |
 | 8 brands | 8 demonstration brands |
 | Firebase Authentication | Email and password authentication |
-| Firestore Database | 6 supported user data collections |
+| Firestore Database | 6 supported user data collections; 5 observed in live tests |
 | Security rules | User-specific data access based on UID |
-| 6 SSR pages | 7 SSR route patterns |
+| 6 SSR pages | 7 explicit SSR route patterns; 404 catch-all uses default SSR |
 | 4 SSG pages | 6 static information pages |
 | 2 CSR pages | 12 personal and transaction routes |
 | 12 TypeScript interfaces | 15 TypeScript interfaces |
 | Responsive design | Desktop, tablet and mobile layouts |
-| Form validation | Login, registration, password reset and address forms |
+| Form validation | Login, registration, password reset, address and checkout forms |
 | Vue fundamentals | Ref, reactive, computed, watch, directives, props, emits, slots and lifecycle hooks |
 | SEO | Page titles, descriptions and server-side rendering |
 | Git version control | 83 development-assistant commits plus subsequent student updates |
@@ -71,7 +71,13 @@ student's local computer:
 - [x] Order confirmation
 - [x] Order history and database storage
 - [x] Public GitHub repository
-- [ ] Presentation video
+- [ ] Live password reset and review submission
+- [ ] Two-account Firestore isolation test
+- [ ] Fresh clone and dependency installation on a separate local directory
+- [ ] Confirm reference site approval with instructor
+- [ ] Verify complete target-site scope and visual comparison
+- [ ] Presentation video (3–5 minutes, side-by-side comparison and search-to-order flow)
+- [ ] Prepare oral defense and live code change
 - [ ] Final submission
 
 ## Project Repository

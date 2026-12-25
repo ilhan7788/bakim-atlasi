@@ -18,8 +18,9 @@ The project uses shopping functionalities inspired
 by Watsons Türkiye while maintaining an original
 brand identity and visual design.
 
-All products, prices, and payments are simulated
-for educational purposes.
+Watsons Türkiye was selected because its beauty retail catalog, search, filtering, product detail, cart and account workflows provide a useful reference for the course's routing, state-management and database requirements. Bakım Atlası implements an original educational interpretation of these workflows rather than copying the reference site's proprietary design or assets.
+
+All products, prices, and payments are simulated for educational purposes.
 
 ## Technologies Used
 
@@ -211,30 +212,44 @@ The Express backend provides 15 GET endpoints.
 List endpoints support search, filtering,
 sorting and pagination.
 
-## Rendering Strategies
+## Route Inventory and Rendering Strategies
 
-### Server-Side Rendering (SSR)
+The following table lists all 26 Vue route files. The route rules are defined in `nuxt.config.ts`; dynamic segments are shown as parameters.
 
-Used for the homepage, product catalog,
-categories, product details, search, brands,
-and campaigns.
+| Route | Page | Render mode |
+|---|---|---|
+| / | Home | SSR |
+| /categories | Category directory | SSR |
+| /category/:slug | Category products | SSR |
+| /product/:id | Product detail | SSR |
+| /search | Search and product listing | SSR |
+| /brand/:slug | Brand products | SSR |
+| /campaigns | Campaigns | SSR |
+| /about | About | SSG |
+| /help | Help / FAQ | SSG |
+| /contact | Contact | SSG |
+| /privacy | Privacy policy | SSG |
+| /returns | Returns policy | SSG |
+| /terms | Terms of use | SSG |
+| /cart | Shopping cart | CSR |
+| /checkout | Address, shipping and simulated payment steps | CSR |
+| /confirmation | Order confirmation | CSR |
+| /login | Sign in | CSR |
+| /register | Registration | CSR |
+| /forgot-password | Password reset | CSR |
+| /favorites | Favorites | CSR |
+| /account | Profile | CSR |
+| /account/addresses | Address management | CSR |
+| /account/orders | Order history | CSR |
+| /account/orders/:id | Order detail | CSR |
+| /account/reviews | My reviews | CSR |
+| /:slug(.*)* | Unknown-route handling | Default SSR |
 
-### Static Site Generation (SSG)
+`error.vue` handles general errors and 404 responses separately. The four layouts are default, auth, checkout and account.
 
-Used for informational pages:
+SSR is used for public catalog content and search visibility. SSG pre-renders stable informational content at build time. CSR keeps account-specific and transaction pages in the browser where Firebase authentication and user state are available.
 
-- About
-- Help
-- Contact
-- Privacy
-- Returns
-- Terms
-
-### Client-Side Rendering (CSR)
-
-Used for personal and interactive pages,
-including account management, shopping cart,
-favorites, authentication and checkout.
+The interface also includes a mini-cart drawer, mobile menu, mobile filter panel, address add/edit modal, sign-in modal, quick product preview and toast notifications.
 
 ## Testing
 
@@ -303,9 +318,7 @@ https://github.com/ilhan7788/bakim-atlasi
 
 This project is intended for educational use.
 
-It does not process real payments, use the
-official Watsons API, or provide commercial
-shopping services.
+It does not process real payments, connect to real stock or shipping services, use the official Watsons API, or provide commercial shopping services. Its original design and demonstration product gallery differ from Watsons; complete visual and page-by-page equivalence to the live reference site has not been verified. The profile name required a manual correction during local testing. Live password reset, review submission and cross-user data isolation remain unverified.
 
 The application is configured for local
 development. Remote deployment requires an
